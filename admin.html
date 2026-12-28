@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Paneli</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box wide">
+    <div class="top">
+      <h1>Admin Paneli</h1>
+      <div>
+        <a href="/profile.html">Profilim</a>
+        <button id="logoutBtn">Çıkış</button>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Ad Soyad</th><th>E-posta</th><th>Telefon</th><th>Rol</th><th>Kayıt Tarihi</th><th></th>
+        </tr>
+      </thead>
+      <tbody id="usersBody"></tbody>
+    </table>
+
+    <p id="message" class="msg"></p>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

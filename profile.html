@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profilim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <div class="top">
+      <h1 id="welcome">Profilim</h1>
+      <button id="logoutBtn">Çıkış</button>
+    </div>
+
+    <p id="adminLink" class="hidden"><a href="/admin.html">Admin paneline git</a></p>
+
+    <form id="profileForm">
+      <input type="text" id="firstName" placeholder="Ad" required minlength="2">
+      <input type="text" id="lastName" placeholder="Soyad" required minlength="2">
+      <input type="email" id="email" placeholder="E-posta" required>
+      <input type="text" id="phone" placeholder="Telefon" required
+             pattern="0[0-9]{10}" maxlength="11" title="11 haneli ve 0 ile başlamalı">
+      <!-- Boş bırakılırsa şifre değişmez -->
+      <input type="password" id="password" placeholder="Yeni şifre (değiştirmek istemiyorsan boş bırak)" minlength="8">
+      <button type="submit">Bilgilerimi Güncelle</button>
+    </form>
+
+    <hr>
+    <button id="deleteBtn" class="danger">Hesabımı Sil</button>
+
+    <p id="message" class="msg"></p>
+  </div>
+
+  <script src="common.js"></script>
+  <script src="profile.js"></script>
+</body>
+</html>
